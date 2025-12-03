@@ -1,0 +1,9 @@
+streamlit
+ccxt
+ta
+pandas
+matplotlib
+seaborn
+requests
+schedule
+python-dotenv
